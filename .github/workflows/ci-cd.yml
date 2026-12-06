@@ -51,7 +51,7 @@ jobs:
       - uses: docker/metadata-action@v5
         id: meta
         with:
-          images: ghcr.io/${{ github.repository }}
+          images: ghcr.io/yanat205/devops-final
           tags: |
             type=raw,value=latest
             type=sha
