@@ -1,6 +1,7 @@
 global:
-  scrape_interval: 5s
+  scrape_interval: 15s
+
 scrape_configs:
   - job_name: 'app'
     static_configs:
-      - targets: ['app:3000']   # НЕ localhost! В сети compose сервисы видны по именам
+      - targets: ['app:3000']
